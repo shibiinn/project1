@@ -1,32 +1,163 @@
+<!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>project 1</title>
+    <title>TaskFlow</title>
+
     <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/responsive.css">
 </head>
+
 <body>
+
+
     <header>
-        <nav>
-            <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="#">About</a></li>
-                <li><a href="#">Services</a></li>
-                <li><a href="#">Contact</a></li>
+        <nav class="navbar">
+
+            <div class="logo">
+                ✓ TaskFlow
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#tasks">Tasks</a></li>
+                <li><a href="#about">About</a></li>
             </ul>
+
         </nav>
-
     </header>
-    <main>
 
-    </main>
 
+    <section id="home" class="hero">
+
+        <h1>Plan Your Tasks Smarter</h1>
+
+        <p>
+            A simple task planner to organize your day,
+            set deadlines, and stay productive.
+        </p>
+
+    </section>
+
+    
+
+    <section id="tasks" class="task-section">
+
+        <div class="task-card">
+
+            <h2>📋 My Tasks</h2>
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="What needs to be done?">
+
+            <div class="task-row">
+
+                <input
+                    type="date"
+                    id="taskDate">
+
+                <button id="addTaskBtn">
+                  + Add Task
+                </button>
+
+            </div>
+
+            <div id="taskList"></div>
+
+            <div class="stats">
+
+                <span>Total:
+                    <strong id="totalTasks">0</strong>
+                </span>
+
+                <span>Done:
+                    <strong id="completedTasks">0</strong>
+                </span>
+
+                <span>Left:
+                    <strong id="pendingTasks">0</strong>
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+   
+
+    <section id="about" class="about">
+
+        <h2>About TaskFlow</h2>
+
+        <p>
+
+            TaskFlow is a lightweight task planner built for students
+            and busy people who just want a clean place to jot things
+            down, set deadlines, and check them off.
+
+        </p>
+
+        <p>
+
+            This project was built while learning HTML, CSS,
+            and JavaScript focusing on responsive layouts,
+            local storage, and DOM manipulation.
+
+        </p>
+
+        <div class="about-cards">
+
+            <div class="card">
+
+                <div class="icon">⚡</div>
+
+                <h3>Fast</h3>
+
+                <p>Create tasks instantly.</p>
+
+            </div>
+
+            <div class="card">
+
+                <div class="icon">🔒</div>
+
+                <h3>Private</h3>
+
+                <p>Your tasks stay in your browser.</p>
+
+            </div>
+
+            <div class="card">
+
+                <div class="icon">📅</div>
+
+                <h3>Deadlines</h3>
+
+                <p>Never miss important dates.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+   
     <footer>
 
+        <p>
+
+            © 2026 TaskFlow • Built with HTML, CSS & JavaScript
+
+        </p>
+
     </footer>
+
     <script src="js/script.js"></script>
 
-
 </body>
+
 </html>
